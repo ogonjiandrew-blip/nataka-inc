@@ -1,4 +1,5 @@
 import { videoUploadDates } from "./videoDates";
+import { searchServicePages } from "./servicesSearch";
 
 export type CaseStudy = {
   eyebrow: string;
@@ -168,8 +169,8 @@ export const servicePages: ServicePage[] = [
     metaDescription:
       "Nataka Inc directs and produces music videos for Kenya's top artists including Ssaru and Fathermoh. Cinematic music video production in Nairobi, concept to final cut. Book your shoot.",
     label: "Music Video Production",
-    headline: "Music Videos",
-    headlineAccent: "That Travel.",
+    headline: "Music Video Production",
+    headlineAccent: "in Kenya.",
     heroImage: "/stills/teslah/web-6.jpg",
     heroSummary: "Concept, shoot and edit for artists, plus the teasers and vertical cut-downs your release week needs.",
     work: ["kwanini", "cool-in-school"],
@@ -217,8 +218,8 @@ export const servicePages: ServicePage[] = [
     metaDescription:
       "Nataka Inc builds distinctive brands for the East African market. Brand strategy, identity, positioning and messaging for Kenyan businesses that refuse to blend in. Start with a conversation.",
     label: "Brand Strategy",
-    headline: "Brands Built",
-    headlineAccent: "To Last.",
+    headline: "Brand Strategy Agency",
+    headlineAccent: "in Kenya.",
     heroImage: "/stills/ssaru/2.jpg",
     heroSummary: "Positioning, identity and messaging that give every ad, film and post the same clear point.",
     work: ["sarit", "teslah"],
@@ -265,8 +266,8 @@ export const servicePages: ServicePage[] = [
     metaDescription:
       "Digital marketing for companies in Kenya. Nataka connects strategy, social content, paid campaigns and enquiry journeys. Discuss your scope and service budget.",
     label: "Digital Marketing",
-    headline: "Digital Marketing",
-    headlineAccent: "in Kenya.",
+    headline: "Digital Marketing Agency",
+    headlineAccent: "in Nairobi.",
     heroImage: "/stills/1/6.jpg",
     heroSummary: "A Nairobi team for company marketing: campaign strategy, content production, paid distribution and a clearer route from interest to enquiry.",
     packageName: "Social Content Engine",
@@ -524,7 +525,7 @@ export const servicePages: ServicePage[] = [
       "Social media marketing in Kenya for company teams. Content strategy, filming, short videos and campaign support. Monthly content from KES 150K. Scope quoted.",
     label: "Social Media Marketing",
     headline: "Social Media Marketing",
-    headlineAccent: "in Kenya.",
+    headlineAccent: "Agency in Kenya.",
     heroImage: "/stills/4/1.jpg",
     heroSummary: "A content team for Kenyan companies: strategy, shoot days, short videos and a calendar. Monthly social content starts at KES 150K, with the final scope quoted.",
     packageName: "Social Content Engine",
@@ -584,8 +585,8 @@ export const servicePages: ServicePage[] = [
     metaDescription:
       "Influencer and creator marketing in Kenya: matched creators, managed campaigns and content that converts. Nataka Inc runs influencer campaigns built on results, not just reach.",
     label: "Influencer Marketing",
-    headline: "Creators Who",
-    headlineAccent: "Actually Convert.",
+    headline: "Influencer Marketing",
+    headlineAccent: "Agency in Kenya.",
     heroImage: "/stills/ssaru/1.jpg",
     heroSummary: "Creator campaigns matched to your audience, with briefs, usage rights and reporting agreed upfront.",
     work: ["black-torch", "gun-vs-sword"],
@@ -634,8 +635,8 @@ export const servicePages: ServicePage[] = [
     metaDescription:
       "Nataka Inc is a full-service creative agency in Nairobi: strategy, film, design and campaigns for brands that refuse to blend in. One team from idea to execution across East Africa.",
     label: "Creative Agency",
-    headline: "A Creative Agency",
-    headlineAccent: "Built Different.",
+    headline: "Creative & Advertising",
+    headlineAccent: "Agency in Nairobi.",
     heroImage: "/ai/aanother/lineup.jpg",
     heroSummary: "Ideas, design, film and campaigns from one Nairobi team, for brands that want to stand apart.",
     work: ["za-mabuda", "aanother"],
@@ -942,10 +943,12 @@ export const servicePages: ServicePage[] = [
   },
 ];
 
+const allServicePages: ServicePage[] = [...servicePages, ...searchServicePages];
+
 export function getServiceBySlug(slug: string): ServicePage | undefined {
-  return servicePages.find((s) => s.slug === slug);
+  return allServicePages.find((s) => s.slug === slug);
 }
 
 export function getAllServices(): ServicePage[] {
-  return servicePages;
+  return allServicePages;
 }

@@ -44,6 +44,13 @@ const services: ServiceItem[] = [
     alt: "MAXUS T60 campaign still from Nataka Inc's automotive films and social content",
   },
   {
+    title: "SEO & AI search",
+    line: "Keyword research from Kenya data, pages that rank, schema for AI assistants. From KES 60K a month.",
+    href: "/services/seo-services-kenya",
+    image: "/stills/nataka-on-set/nataka-inc-marketing-video-presenter.jpg",
+    alt: "Nataka Inc presenter on a marketing video set in Nairobi",
+  },
+  {
     title: "Brand strategy",
     line: "Positioning, identity and messaging, so every ad says the same thing.",
     href: "/services/brand-strategy-kenya",

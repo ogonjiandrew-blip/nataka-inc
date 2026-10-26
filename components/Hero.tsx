@@ -48,7 +48,7 @@ export default function Hero() {
           </p>
 
           <h1 className="font-heading font-extrabold uppercase stretch-wide leading-[0.94] tracking-[-0.025em] text-[clamp(2rem,8.6vw,8.25rem)]">
-            <span className="sr-only">Nataka Inc, marketing and brand promotion agency in Nairobi, Kenya. </span>
+            <span className="sr-only">Nataka Inc, marketing agency in Nairobi, Kenya. </span>
             {lines.map((l, i) => (
               <span
                 key={l.text}
@@ -66,7 +66,7 @@ export default function Hero() {
               className="hero-rise font-sans text-cream/80 text-base md:text-lg leading-relaxed max-w-[46ch]"
               style={{ animationDelay: "700ms" }}
             >
-              Digital marketing, social media content and brand films for businesses in Kenya. Strategy,
+              A marketing agency in Nairobi for companies across Kenya: digital marketing, social media, SEO and brand films. Strategy,
               cinematic production and rollout, built around your buyer and your next campaign.
             </p>
 

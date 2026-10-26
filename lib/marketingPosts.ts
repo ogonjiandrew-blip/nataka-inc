@@ -54,8 +54,8 @@ export const marketingPosts: Post[] = [
   },
   {
     slug: "how-to-choose-digital-marketing-agency-kenya",
-    title: "How to Choose a Digital Marketing Agency in Kenya",
-    metaTitle: "Choosing a Digital Marketing Agency in Kenya | Nataka Inc",
+    title: "Best Digital Marketing Agencies in Kenya: How to Choose One (2026)",
+    metaTitle: "Best Digital Marketing Agencies in Kenya: How to Choose (2026) | Nataka Inc",
     excerpt: "A practical agency selection guide for Kenyan companies: assess relevant work, strategy, account ownership, scope, reporting and the route to a proposal.",
     category: "Buying Marketing Services",
     date: "2026-10-16",

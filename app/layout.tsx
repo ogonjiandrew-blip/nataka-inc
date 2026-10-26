@@ -43,16 +43,18 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Digital & Social Media Marketing in Kenya | Nataka Inc",
+    default: "Marketing Agency in Nairobi, Kenya | Nataka Inc",
     template: "%s | Nataka Inc",
   },
 
   description:
-    "Digital and social media marketing for companies in Kenya. Nataka combines campaign strategy, content production and paid distribution. Discuss your brief.",
+    "Nataka Inc is a marketing agency in Nairobi, Kenya: digital marketing, social media, SEO, brand films and paid campaigns for companies across Kenya. Published packages, scope quoted.",
 
   // A focused set of core terms. (Google ignores the keywords meta for ranking;
   // real targeting lives in page titles, H1s, content and the service landing pages.)
   keywords: [
+    "marketing agency Nairobi",
+    "marketing agencies in Kenya",
     "media and marketing agency Nairobi",
     "video production company Nairobi",
     "video production company Kenya",
@@ -81,9 +83,9 @@ export const metadata: Metadata = {
     locale: "en_KE",
     url: siteUrl,
     siteName: "Nataka Inc",
-    title: "Digital & Social Media Marketing in Kenya | Nataka Inc",
+    title: "Marketing Agency in Nairobi, Kenya | Nataka Inc",
     description:
-      "Campaign strategy, cinematic brand films and social content for businesses in Kenya. Plan your next brand campaign with Nataka Inc in Nairobi.",
+      "Digital marketing, social media, SEO and brand films for companies in Kenya. Plan your next campaign with Nataka Inc, a marketing agency in Nairobi.",
     images: [
       {
         url: `${siteUrl}/og-image.jpg`,
@@ -96,9 +98,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Digital & Social Media Marketing in Kenya | Nataka Inc",
+    title: "Marketing Agency in Nairobi, Kenya | Nataka Inc",
     description:
-      "Campaign strategy, cinematic brand films and social content for businesses in Kenya. Discuss your next campaign with Nataka Inc.",
+      "Digital marketing, social media, SEO and brand films for companies in Kenya. Discuss your next campaign with Nataka Inc.",
     images: [`${siteUrl}/og-image.jpg`],
     creator: "@natakainc",
   },
@@ -181,6 +183,8 @@ export default function RootLayout({
                     "music video production",
                     "brand strategy",
                     "digital marketing",
+                    "search engine optimisation in Kenya",
+                    "AI search optimisation",
                     "social media marketing in Kenya",
                     "social content production",
                     "public relations",
@@ -235,6 +239,8 @@ export default function RootLayout({
                       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Video Production", url: `${siteUrl}/services/video-production-nairobi` } },
                       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Brand Strategy", url: `${siteUrl}/services/brand-strategy-kenya` } },
                       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Digital Marketing", url: `${siteUrl}/services/digital-marketing-nairobi` } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO Services", url: `${siteUrl}/services/seo-services-kenya` } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Marketing Agency Services", url: `${siteUrl}/services/marketing-agency-kenya` } },
                       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Social Media Marketing", url: `${siteUrl}/services/social-media-marketing-kenya` } },
                       { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Video Production", url: `${siteUrl}/services/ai-video-production-kenya` } },
                     ],

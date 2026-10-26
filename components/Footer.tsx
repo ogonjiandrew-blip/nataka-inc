@@ -8,6 +8,8 @@ const services = [
   { label: "Brand Strategy", href: "/services/brand-strategy-kenya" },
   { label: "Social Media Marketing", href: "/services/social-media-marketing-kenya" },
   { label: "Digital Marketing", href: "/services/digital-marketing-nairobi" },
+  { label: "Marketing Agency in Kenya", href: "/services/marketing-agency-kenya" },
+  { label: "SEO Services", href: "/services/seo-services-kenya" },
   { label: "Event Video", href: "/services/event-video-production-kenya" },
   { label: "Automotive Marketing", href: "/services/automotive-marketing-kenya" },
   { label: "All services", href: "/services" },
