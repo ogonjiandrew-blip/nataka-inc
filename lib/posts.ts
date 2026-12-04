@@ -17,6 +17,76 @@ export type Post = {
 export const posts: Post[] = [
   ...marketingPosts,
   {
+    slug: "how-to-light-a-scene-with-one-light",
+    title: "How to Light a Scene With One Light: A Beginner's Guide to Cinematic Lighting",
+    excerpt:
+      "Make your film look expensive with a single light. Placement, softening, bounce, falloff and exposure, plus three one-light setups to steal.",
+    category: "Film Craft",
+    date: "2026-12-04",
+    readTime: "6 min read",
+    coverImage: "/stills/1/2.jpg",
+    content: `<p>Most beginners think they need a truck full of lights to make a film look expensive. They don't. Some of the most memorable images in cinema were built around a single source: a window, a lamp, a streetlight, the sun. One light, placed with intent, beats five lights thrown at a problem. This guide shows you how to light an entire scene with one light, and make it look like a decision rather than a budget.</p>
+
+<h2>Why One Light Works</h2>
+<p>Light on its own isn't the point. <strong>Shadow is.</strong> Shape, mood and depth all come from the contrast between where light lands and where it falls away. Beginners kill that contrast by adding lights to "fix" shadows until the frame goes flat.</p>
+<p>A single source forces you to make choices. Where is the light coming from in the story? What should the audience see first? What can sit in darkness? Answer those three questions and you are already thinking like a cinematographer.</p>
+
+<h2>Step 1: Decide Where the Light Lives</h2>
+<p>Every good one-light setup is <em>motivated</em>. The audience should believe the light comes from something in the world of the film: a window, a desk lamp, a TV, a fridge door, a car headlight. Before you place your light, pick its story source and put the light where that source would be, or just outside frame on the same side.</p>
+<p>No natural motivation? Put a practical lamp in the background. It tells the eye where the light is "coming from" and makes your real light invisible.</p>
+
+<h2>Step 2: Place It to Shape the Face</h2>
+<p>Where you put the light relative to the subject and the camera changes everything. Four positions cover nearly every scene a beginner will shoot:</p>
+<ul>
+<li><strong>45 degrees to the side, slightly above eye line.</strong> The classic key. One side of the face is lit, the other falls into soft shadow. Instantly dimensional, and the safest place to start.</li>
+<li><strong>90 degrees to the side (side light).</strong> Half the face lit, half in darkness. Tension, secrecy, conflict. Perfect for thrillers and confessions.</li>
+<li><strong>Behind the subject (backlight).</strong> A rim of light around hair and shoulders, the face mostly in shadow. Mysterious, romantic, and excellent for silhouettes against haze or a bright window.</li>
+<li><strong>Far side key (short side).</strong> Light the side of the face turned <em>away</em> from camera. This is the single biggest upgrade most beginners can make. It sculpts the face, slims it, and pushes your shadow side toward the lens, which is where depth lives.</li>
+</ul>
+<p>Move the light, not the camera, until the face looks right. Walk it around in a slow circle and watch the monitor. You will see the mood shift in real time.</p>
+
+<h2>Step 3: Make It Soft (Usually)</h2>
+<p>A bare bulb or LED panel pointed straight at a face is hard light: sharp shadows, shiny skin, harsh edges. Sometimes that is exactly what you want (noir, interrogation, midday sun). Most of the time, you want soft light.</p>
+<p>The rule is simple: <strong>the bigger the source relative to the subject, the softer the light.</strong> You make a light bigger by pushing it through or bouncing it off something large:</p>
+<ul>
+<li>A softbox or lantern on the light itself.</li>
+<li>A white bedsheet or shower curtain hung a metre in front of the light.</li>
+<li>Bouncing the light into a white wall or ceiling, so the wall becomes your source.</li>
+<li>A sheet of foam board or a cheap 5-in-1 reflector (around USD 20) as the bounce surface.</li>
+</ul>
+<p>Then bring the soft source as close to the subject as the frame allows. Closer means softer and faster falloff, so the background drops into darkness on its own. That falloff is where the "cinematic" look comes from.</p>
+
+<h2>Step 4: Use Bounce Instead of a Second Light</h2>
+<p>If the shadow side is too dark, don't add another lamp. Add a bounce. Hold a white card, foam board or even a white T-shirt on the shadow side, just outside frame, and angle it to catch the spill from your key. You get gentle fill that comes from the same direction and colour as your main light, so it never looks lit twice.</p>
+<p>Want the opposite? Use <strong>negative fill</strong>: a black cloth, black foam board or dark jacket on the shadow side. It soaks up the bounce from white walls and deepens the shadow. Many professionals spend more time taking light away than adding it.</p>
+
+<h2>Step 5: Let the Background Fall Off</h2>
+<p>Separation between subject and background is what makes a frame feel deep. With one light, you control it with distance:</p>
+<ul>
+<li>Pull your subject <strong>away from the wall</strong>. Two or three metres is ideal. The light that hits them will barely reach the background.</li>
+<li>Flag the light off the background with a piece of black card, a door, or a chair with a coat over it.</li>
+<li>Leave a practical or a window glowing in the background. A small pool of light behind your subject reads as depth, not darkness.</li>
+</ul>
+<p>Your goal is a bright subject against a darker, textured background. Not black, not flat. Just lower.</p>
+
+<h2>Step 6: Expose for the Light, Not the Shadow</h2>
+<p>One-light setups fail most often in exposure. Beginners panic at the dark side of the frame and crank ISO or open the iris until the shadows look "safe". The highlights blow out, the mood disappears.</p>
+<p>Expose for the <strong>lit side of the face</strong>. Use your camera's zebras (set around 70 to 80 percent for skin) or false colour if you have it. Keep ISO at your camera's native or base value for clean shadows. Lock white balance manually to match your light (3200K for tungsten, 5600K for daylight LEDs) so skin stays consistent shot to shot. If you are shooting on a phone, use an app with manual exposure and lock it. Auto mode will try to brighten your shadows and undo all your work.</p>
+
+<h2>Three One-Light Setups to Steal</h2>
+<h3>The Window Portrait</h3>
+<p>Seat your subject side-on to a large window on an overcast day. Camera on the shadow side, shooting into the short side of the face. White card for fill if needed. This is the cheapest beautiful light on earth, and it is how countless indie features were shot.</p>
+<h3>The Desk Lamp Confession</h3>
+<p>Night interior. A practical lamp in frame, your real light (softened) just off-frame on the same side and slightly higher. Everything else dark. Two characters can share it: one gets the front, the other gets edge light from behind. One source, two looks.</p>
+<h3>The Backlit Doorway</h3>
+<p>Put your light outside a doorway or behind a window, pointed toward the camera. Add a little haze (a cheap water-based hazer or even steam) and your subject becomes a silhouette with a glowing rim. Instant mood for a music video or trailer.</p>
+
+<h2>The Real Lesson</h2>
+<p>One light teaches you to see. Shoot a short scene this week with nothing but one light and a white card. Then shoot it again with the light on the other side. That comparison will teach you more than any gear upgrade.</p>
+
+<p><strong>Ready to make something that looks expensive?</strong> Nataka Inc is a premium film and media studio that lights, shoots and finishes commercials, music videos and brand films for clients around the world. If you have a project that deserves real cinematography, <a href="https://natakainc.com/contact">talk to us at natakainc.com/contact</a>.</p>`,
+  },
+  {
     slug: "ai-video-production-kenya-guide",
     title: "AI Video Production in Kenya: What It Can Do for Your Brand in 2026 (and What It Can't)",
     excerpt:
