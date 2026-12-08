@@ -15,7 +15,7 @@ export type Project = {
   gallery?: string[];
   /** Full film with sound, opened in the player. */
   film?: string;
-  /** Case-study page, or the original post when the film lives on a creator's account. */
+  /** Case-study page, the original post when the film lives on a creator's account, or the client's own website. */
   href?: string;
 };
 
@@ -27,7 +27,7 @@ export const projects: Record<string, Project> = {
     poster: "/videos/chiq-poster.jpg",
     alt: "Burrata pizza served at ChiQ, from Nataka Inc's AI new-menu film for ChiQ Japanese restaurant",
     preview: "/videos/previews/chiq.mp4",
-    href: "https://www.instagram.com/chiq_japanese_restaurant/",
+    href: "https://japaneserestaurant-chiqkenya.com/",
   },
   maxus: {
     id: "maxus",

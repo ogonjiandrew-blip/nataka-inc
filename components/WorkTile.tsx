@@ -6,6 +6,16 @@ import Link from "next/link";
 import { ArrowUpRight, Play } from "@phosphor-icons/react";
 import type { Project } from "@/lib/work";
 
+/** What an outside link opens, for the tile's label: the platform for a post, "Website" for a client's own site. */
+function linkLabel(href: string) {
+  const host = new URL(href).hostname.replace(/^www\./, "");
+  if (host.endsWith("instagram.com")) return "Instagram";
+  if (host.endsWith("tiktok.com")) return "TikTok";
+  if (host.endsWith("youtube.com") || host === "youtu.be") return "YouTube";
+  if (host.endsWith("facebook.com")) return "Facebook";
+  return "Website";
+}
+
 /**
  * One piece of work, framed like a screen: a rounded card whose preview loop
  * (or cycling stills) plays while the card is on screen, lighting the room
@@ -30,8 +40,9 @@ export default function WorkTile({
   const [playing, setPlaying] = useState(false);
   const [frame, setFrame] = useState(0);
   const gallery = project.gallery ?? [];
-  // Films that live on a creator's own account open their original post
+  // Films that live on a creator's own account open their original post; some tiles open the client's own site
   const external = project.href?.startsWith("http") ?? false;
+  const label = external && project.href ? linkLabel(project.href) : "";
 
   // Play only while on screen: saves data, and the page feels alive where you look
   useEffect(() => {
@@ -112,7 +123,7 @@ export default function WorkTile({
           <p className="mt-1.5 font-sans text-sm text-cream/55">{project.meta}</p>
         </div>
         <span className="mt-1 shrink-0 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-cream/60 group-hover:text-signal transition-colors">
-          {project.film ? "Watch" : external ? "Instagram" : "Case study"}
+          {project.film ? "Watch" : external ? label : "Case study"}
           {!project.film && <ArrowUpRight size={12} weight="bold" />}
         </span>
       </div>
@@ -135,7 +146,7 @@ export default function WorkTile({
           target="_blank"
           rel="noopener noreferrer"
           className="group block"
-          aria-label={`Watch ${project.title} on Instagram`}
+          aria-label={label === "Website" ? `Visit the ${project.title} website` : `Watch ${project.title} on ${label}`}
         >
           {card}
         </a>
